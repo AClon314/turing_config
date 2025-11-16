@@ -1,0 +1,46 @@
+[build-system]
+build-backend = "setuptools.build_meta"
+requires = ["setuptools>=61.0", "wheel"]
+
+
+[project]
+dependencies = ["libcst", "runtime-type-checker", "watchdog", "platformdirs"]
+description = "python as config when toml, yaml, json can't handle. Sacrificed runtime safety so **only run trusted code**(Beware eval(), exec() used and import packages)"
+keywords = ["config", "type", "typing"]
+name = "turing_config"
+readme = "README.md"
+version = "0.0.1"
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python",
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+]
+requires-python = ">=3.11"
+
+
+[[project.authors]]
+name = "nolca"
+email = "nolca@qq.com"
+
+
+[project.license]
+file = "LICENSE"
+
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+
+[project.urls]
+Download = "http://github.com/AClon314/turing_config/releases"
+Homepage = "http://github.com/AClon314/turing_config"
+
+
+[tool.setuptools.package-dir]
+turing_config = "."
